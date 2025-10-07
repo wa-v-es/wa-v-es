@@ -1,7 +1,7 @@
-## Hi there 👋
+### Hi, I'm Shubh. Kind of you to visit!
 
 <!--
-**wa-v-es/wa-v-es** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**mdtanker/mdtanker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
@@ -14,3 +14,22 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+I am a Postdoc at University of South Carolina who uses *seismology* to study the Earth, from surface to the core mantle boundary. I love looking at seismograms!
+
+## Research
+
+Current research :hourglass_flowing_sand::
+
+* Tracking subducting slabs in the mantle and improving the seismic lens
+
+* Sediment and crust imaging using passive seismic techniques
+
+Past research :zzz::
+
+* ([Google scholar](https://scholar.google.co.in/citations?user=enEgUhQAAAAJ&hl=en))
+
+
+Other research interests include:
+* Earth structure under the ocean using novel phases
+* Critical mineral viability using passive seismic techniques
+* Imaging mantle plumes
