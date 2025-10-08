@@ -11,7 +11,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-I am a Postdoc at the University of South Carolina who uses *seismology* to study the Earth, from surface to the core-mantle boundary. I love looking at seismograms!
+I am a Postdoc at the University of South Carolina who uses *seismology* to study the Earth, from surface to the core-mantle boundary. I love looking at seismograms, both real and synthetic!
 
 ## Research
 
@@ -35,3 +35,8 @@ Other research interests include:
 📫 How to reach me: sagrawal@mailbox.sc.edu | agr.shubh.agr@gmail.com
 
 More on my [website](https://sites.google.com/view/seisshubh).
+<br />
+<br />
+<a href="https://github.com/anuraghazra/convoychat">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wa-v-es&layout=compact&langs_count=3&theme=shadow_blue" />
+</a>
