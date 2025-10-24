@@ -1,4 +1,4 @@
-### Hi, I'm Shubh - kind of you to visit!
+### Hi, I'm Shubh - welcome!
 
 <!--
 Here are some ideas to get you started:
