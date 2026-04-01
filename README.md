@@ -37,6 +37,6 @@ Other research interests include:
 More on my [website](https://sites.google.com/view/seisshubh).
 <br />
 <br />
-<a href="https://github.com/anuraghazra/convoychat">
+<!-- <a href="https://github.com/anuraghazra/convoychat">
   <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wa-v-es&layout=compact&langs_count=3&theme=shadow_blue" />
-</a>
+</a> -->
